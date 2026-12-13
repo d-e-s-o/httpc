@@ -39,7 +39,7 @@ http = "0.2"
 thiserror = "2.0"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-hyper = {version = "0.14", default-features = false, features = ["client", "http1", "http2", "tcp"]}
+hyper = {version = "1.13", default-features = false, features = ["client", "http1", "http2", "tcp"]}
 hyper-tls = {version = "0.5", default-features = false}
 
 [target.'cfg(target_arch = "wasm32")'.dependencies]

@@ -36,7 +36,7 @@ path = "tests/test/runner.rs"
 async-trait = "0.1.50"
 bytes = "1.0"
 http = "0.2"
-thiserror = "1.0"
+thiserror = "2.0"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 hyper = {version = "0.14", default-features = false, features = ["client", "http1", "http2", "tcp"]}

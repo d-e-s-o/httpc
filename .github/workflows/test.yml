@@ -14,7 +14,7 @@ env:
   # effects on the generated code, likely only in terms of section
   # arrangement. See
   # https://doc.rust-lang.org/rustc/codegen-options/index.html#debuginfo
-  RUSTFLAGS: '-C debuginfo=line-tables-only'
+  RUSTFLAGS: '-D warnings -C debuginfo=line-tables-only'
 
 jobs:
   test-native:
@@ -55,4 +55,4 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: clippy
-      - run: cargo clippy --no-deps --all-targets --workspace -- -A unknown_lints -D warnings
+      - run: cargo clippy --no-deps --all-targets --workspace -- -A unknown_lints
